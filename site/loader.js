@@ -1,6 +1,6 @@
 import { createPlayer } from "./player.js";
 
-const COLORS = ["#ffd400", "#ff4a2e", "#bfe3ff", "#ff9ec7", "#5a2bd8", "#d6ff4b", "#0f5b3e", "#ffffff"];
+const COLORS = ["#1f2bff", "#ffd400", "#ff4a2e", "#bfe3ff", "#ff9ec7", "#5a2bd8", "#d6ff4b", "#0f5b3e"];
 const BEAMS = 40;
 const LONGEST_WAIT = 6000;
 

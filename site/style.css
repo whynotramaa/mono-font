@@ -14,6 +14,28 @@
   font-family: "Sigil Mono Calc";
   base-palette: 0;
   override-colors:
+    0 #0a7a3d,
+    1 #73737c,
+    2 #d4320c,
+    3 #a8401f,
+    4 #1f2bff,
+    5 #c2123d,
+    6 #00614a,
+    7 #8a2be2,
+    8 #a34f00,
+    9 #161618,
+    10 #73737c,
+    11 #d8001c,
+    12 #161618,
+    13 #1f2bff,
+    14 #1f2bff,
+    15 #d8001c;
+}
+
+@font-palette-values --loader {
+  font-family: "Sigil Mono Calc";
+  base-palette: 0;
+  override-colors:
     0 #ffe14a,
     1 #b4bbff,
     2 #ffb09f,
@@ -182,11 +204,15 @@
   --ss20: 1;
 }
 
-.stage,
+.stage {
+  --ground: #ffffff;
+  --ink: #161618;
+  font-palette: --play;
+}
+
 .end {
   --ground: #1f2bff;
   --ink: #ffffff;
-  font-palette: --play;
 }
 
 .ss17 {
@@ -263,7 +289,7 @@
 }
 
 body {
-  background: #1f2bff;
+  background: #ffffff;
   font: 1rem/1.5 "Sigil Mono Calc", ui-monospace, monospace;
   font-feature-settings: "calt" 0;
 }
@@ -291,7 +317,7 @@ a {
   overflow: hidden;
   background: #000000;
   color: #ffffff;
-  font-palette: --play;
+  font-palette: --loader;
   animation: leave 0s 15s forwards;
 }
 
@@ -417,7 +443,7 @@ a {
 .flood {
   width: 100%;
   height: 100%;
-  background: #1f2bff;
+  background: #ffffff;
   scale: 0 1;
 }
 
