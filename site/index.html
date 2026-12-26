@@ -5,209 +5,124 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Sigil Mono</title>
     <meta name="description" content="A code font that highlights, counts and computes, with no JavaScript." />
+    <meta name="theme-color" content="#1f2bff" />
     <link rel="preload" href="fonts/SigilMonoCalc-Regular.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="stylesheet" href="style.css" />
     <script src="script.js" defer></script>
   </head>
   <body>
-    <header class="bar">
-      <a class="brand" href="#top">Sigil Mono</a>
-      <div class="choices">
-        <fieldset>
-          <legend>Theme</legend>
-          <label><input type="radio" name="theme" id="paper" checked /><span>Paper</span></label>
-          <label><input type="radio" name="theme" id="dusk" /><span>Dusk</span></label>
-          <label><input type="radio" name="theme" id="contrast" /><span>Contrast</span></label>
-        </fieldset>
-        <fieldset>
-          <legend>Light</legend>
-          <label><input type="radio" name="light" id="auto" checked /><span>Auto</span></label>
-          <label><input type="radio" name="light" id="light" /><span>Light</span></label>
-          <label><input type="radio" name="light" id="dark" /><span>Dark</span></label>
-        </fieldset>
-      </div>
-    </header>
+    <main>
+      <section class="scene stage">
+        <h1>Sigil Mono</h1>
+        <textarea class="play" rows="4" wrap="off" spellcheck="false" autocapitalize="off" autocomplete="off" aria-label="Playground">draw([{x: 1}])
+"#ff5733"
+// TODO sleep
+12*7=</textarea>
+        <div class="toggles" role="group" aria-label="Features">
+          <label title="Rainbow brackets">
+            <input type="checkbox" id="ss12" aria-label="Rainbow brackets" checked />
+            <svg aria-hidden="true"><use href="icons.svg#brackets" /></svg>
+          </label>
+          <label title="Syntax ink">
+            <input type="checkbox" id="ss13" aria-label="Syntax ink" checked />
+            <svg aria-hidden="true"><use href="icons.svg#ink" /></svg>
+          </label>
+          <label title="Code smells">
+            <input type="checkbox" id="ss14" aria-label="Code smells" checked />
+            <svg aria-hidden="true"><use href="icons.svg#smells" /></svg>
+          </label>
+          <label title="Hex swatches">
+            <input type="checkbox" id="ss15" aria-label="Hex swatches" checked />
+            <svg aria-hidden="true"><use href="icons.svg#swatches" /></svg>
+          </label>
+          <label title="Digit groups">
+            <input type="checkbox" id="ss16" aria-label="Digit groups" />
+            <svg aria-hidden="true"><use href="icons.svg#digits" /></svg>
+          </label>
+          <label title="Streamer mode">
+            <input type="checkbox" id="ss17" aria-label="Streamer mode" />
+            <svg aria-hidden="true"><use href="icons.svg#secrets" /></svg>
+          </label>
+          <label title="Live math">
+            <input type="checkbox" id="ss18" aria-label="Live math" checked />
+            <svg aria-hidden="true"><use href="icons.svg#math" /></svg>
+          </label>
+          <label title="Epoch dates">
+            <input type="checkbox" id="ss19" aria-label="Epoch dates" />
+            <svg aria-hidden="true"><use href="icons.svg#dates" /></svg>
+          </label>
+          <label title="Hidden characters">
+            <input type="checkbox" id="ss20" aria-label="Hidden characters" />
+            <svg aria-hidden="true"><use href="icons.svg#hidden" /></svg>
+          </label>
+        </div>
+        <a class="pill" href="#more">Scroll down</a>
+      </section>
 
-    <main id="top">
-      <section class="intro">
-        <h1>This font reads your code.</h1>
+      <section class="scene ss12" id="more">
+        <textarea class="line wake" rows="1" wrap="off" spellcheck="false" autocapitalize="off" aria-label="Try rainbow brackets">f([{a}])</textarea>
+        <h2>Every bracket finds its other half.</h2>
+      </section>
+
+      <section class="scene ss13">
+        <textarea class="line wake" rows="1" wrap="off" spellcheck="false" autocapitalize="off" aria-label="Try syntax ink">"hi" // yo</textarea>
+        <h2>Strings speak up. Comments step back.</h2>
+      </section>
+
+      <section class="scene ss14">
+        <textarea class="line wake" rows="1" wrap="off" spellcheck="false" autocapitalize="off" aria-label="Try code smells">TODO: nap</textarea>
+        <h2>The things you forgot to delete.</h2>
+      </section>
+
+      <section class="scene ss15">
+        <pre class="wall wake" aria-hidden="true">#fbb #feb #efb #bfb #bfe #bef #bbf #ebf #fbe
+#f99 #fd9 #df9 #9f9 #9fd #9df #99f #d9f #f9d
+#f66 #fc6 #cf6 #6f6 #6fc #6cf #66f #c6f #f6c
+#e44 #eb4 #be4 #4e4 #4eb #4be #44e #b4e #e4b
+#e11 #ea1 #ae1 #1e1 #1ea #1ae #11e #a1e #e1a
+#c11 #c81 #8c1 #1c1 #1c8 #18c #11c #81c #c18
+#a11 #a71 #7a1 #1a1 #1a7 #17a #11a #71a #a17
+#a00 #a50 #5a0 #0a0 #0a5 #05a #00a #50a #a05</pre>
+        <h2>Hex codes wear their own color.</h2>
+      </section>
+
+      <section class="scene ss16">
+        <textarea class="line wake" rows="1" wrap="off" spellcheck="false" autocapitalize="off" aria-label="Try digit groups">1048576000</textarea>
+        <h2>Count the zeros without squinting.</h2>
+      </section>
+
+      <section class="scene ss17">
+        <textarea class="line wake" rows="1" wrap="off" spellcheck="false" autocapitalize="off" aria-label="Try streamer mode">sk-notARealKey12345</textarea>
+        <h2>Share your screen, not your keys.</h2>
+      </section>
+
+      <section class="scene ss18">
+        <textarea class="line wake" rows="1" wrap="off" spellcheck="false" autocapitalize="off" aria-label="Try live math">99*99=</textarea>
+        <h2>The font did that. Change the numbers.</h2>
+      </section>
+
+      <section class="scene ss19">
+        <textarea class="line wake" rows="1" wrap="off" spellcheck="false" autocapitalize="off" aria-label="Try epoch dates">1766680000</textarea>
+        <h2>Timestamps, in human.</h2>
+      </section>
+
+      <section class="scene ss20">
+        <textarea class="line wake" rows="1" wrap="off" spellcheck="false" autocapitalize="off" aria-label="Try hidden characters">ad&#8203;min</textarea>
+        <h2>Something is hiding in this word.</h2>
+      </section>
+
+      <section class="scene end">
+        <nav aria-label="Get the font">
+          <a href="fonts/SigilMono-Regular.woff2" download aria-label="Take it. Download Sigil Mono">Take it.</a>
+          <a href="fonts/SigilMonoCalc-Regular.woff2" download aria-label="With math. Download Sigil Mono Calc">With math.</a>
+          <a href="https://github.com/whynotramaa/mono-font" aria-label="Or read it. Source on GitHub">Or read it.</a>
+        </nav>
+        <button type="button" class="pill" id="copy" hidden>Copy CSS</button>
         <p>
-          The box below is a plain text area. There is no highlighter and no plugin. Every color and
-          every answer comes from the font file. Type in it.
+          Drawn from <a href="https://github.com/googlefonts/spacemono">Space Mono</a>, under the SIL
+          Open Font License. Icons by <a href="https://www.runeicons.com/">Rune Icons</a>.
         </p>
       </section>
-
-      <section class="editor" aria-label="Playground">
-        <div class="toggles">
-          <label class="toggle">
-            <input type="checkbox" id="ss12" checked />
-            <svg class="icon" aria-hidden="true"><use href="icons.svg#brackets" /></svg>
-            <span>Rainbow brackets</span>
-            <code>ss12</code>
-          </label>
-          <label class="toggle">
-            <input type="checkbox" id="ss13" checked />
-            <svg class="icon" aria-hidden="true"><use href="icons.svg#ink" /></svg>
-            <span>Syntax ink</span>
-            <code>ss13</code>
-          </label>
-          <label class="toggle">
-            <input type="checkbox" id="ss14" checked />
-            <svg class="icon" aria-hidden="true"><use href="icons.svg#smells" /></svg>
-            <span>Code smells</span>
-            <code>ss14</code>
-          </label>
-          <label class="toggle">
-            <input type="checkbox" id="ss15" checked />
-            <svg class="icon" aria-hidden="true"><use href="icons.svg#swatches" /></svg>
-            <span>Hex swatches</span>
-            <code>ss15</code>
-          </label>
-          <label class="toggle">
-            <input type="checkbox" id="ss16" />
-            <svg class="icon" aria-hidden="true"><use href="icons.svg#digits" /></svg>
-            <span>Digit groups</span>
-            <code>ss16</code>
-          </label>
-          <label class="toggle">
-            <input type="checkbox" id="ss17" />
-            <svg class="icon" aria-hidden="true"><use href="icons.svg#secrets" /></svg>
-            <span>Streamer mode</span>
-            <code>ss17</code>
-          </label>
-          <label class="toggle">
-            <input type="checkbox" id="ss18" checked />
-            <svg class="icon" aria-hidden="true"><use href="icons.svg#math" /></svg>
-            <span>Live math</span>
-            <code>ss18</code>
-          </label>
-          <label class="toggle">
-            <input type="checkbox" id="ss19" />
-            <svg class="icon" aria-hidden="true"><use href="icons.svg#dates" /></svg>
-            <span>Epoch dates</span>
-            <code>ss19</code>
-          </label>
-          <label class="toggle">
-            <input type="checkbox" id="ss20" />
-            <svg class="icon" aria-hidden="true"><use href="icons.svg#hidden" /></svg>
-            <span>Hidden characters</span>
-            <code>ss20</code>
-          </label>
-        </div>
-        <div class="paper">
-          <div class="samples" hidden>
-            <button type="button" data-sample="javascript">JavaScript</button>
-            <button type="button" data-sample="python">Python</button>
-            <button type="button" data-sample="css">CSS</button>
-            <button type="button" data-sample="log">Server log</button>
-          </div>
-          <textarea id="code" class="play" spellcheck="false" autocapitalize="off" autocomplete="off" wrap="off" aria-label="Code to try">function price(items) {
-  // TODO check the #ff5733 badge
-  const tax = rates[region[0]];
-  console.log(&quot;total (net)&quot;, tax);
-  return sum(items.map((i) =&gt; i.cost));
-}
-
-12*7=
-1024*768=
-1234/7=</textarea>
-          <p class="setting">
-            <code id="setting" class="css-line"></code>
-            <button type="button" id="copy" hidden><svg class="icon" aria-hidden="true"><use href="icons.svg#copy" /></svg><span>Copy CSS</span></button>
-          </p>
-        </div>
-      </section>
-
-      <section>
-        <h2>What it does</h2>
-        <ul class="features">
-        <li class="feature">
-          <h3><svg class="icon" aria-hidden="true"><use href="icons.svg#brackets" /></svg>Rainbow brackets</h3>
-          <p class="example ss12">call(list[map{a}]))</p>
-          <p>Each depth gets a color. A closer whose partner is on another line goes gray.</p>
-        </li>
-        <li class="feature">
-          <h3><svg class="icon" aria-hidden="true"><use href="icons.svg#ink" /></svg>Syntax ink</h3>
-          <p class="example ss13">say(&quot;hello&quot;) // wave</p>
-          <p>Strings are colored and comments go quiet, in most languages.</p>
-        </li>
-        <li class="feature">
-          <h3><svg class="icon" aria-hidden="true"><use href="icons.svg#smells" /></svg>Code smells</h3>
-          <p class="example ss14">// TODO remove this</p>
-          <p>Leftovers like debugger, console.log and merge conflicts stand out.</p>
-        </li>
-        <li class="feature">
-          <h3><svg class="icon" aria-hidden="true"><use href="icons.svg#swatches" /></svg>Hex swatches</h3>
-          <p class="example ss15">color: #ff5733;</p>
-          <p>The # becomes a chip of the color it names, rounded to 4,096 colors.</p>
-        </li>
-        <li class="feature">
-          <h3><svg class="icon" aria-hidden="true"><use href="icons.svg#digits" /></svg>Digit groups</h3>
-          <p class="example ss16">const big = 1048576000</p>
-          <p>Long numbers are tinted in threes. Nothing moves.</p>
-        </li>
-        <li class="feature">
-          <h3><svg class="icon" aria-hidden="true"><use href="icons.svg#secrets" /></svg>Streamer mode</h3>
-          <p class="example ss17">key = ghp_notARealKey1234567</p>
-          <p>Keys show as dots on screen. Copying still gives the real key.</p>
-        </li>
-        <li class="feature">
-          <h3><svg class="icon" aria-hidden="true"><use href="icons.svg#math" /></svg>Live math</h3>
-          <p class="example ss18">1234/7= </p>
-          <p>Whole numbers up to four digits, one operator, and division by 1 to 9.</p>
-        </li>
-        <li class="feature">
-          <h3><svg class="icon" aria-hidden="true"><use href="icons.svg#dates" /></svg>Epoch dates</h3>
-          <p class="example ss19">1766680000</p>
-          <p>Seconds or milliseconds, from 2001 to 2099, always in UTC.</p>
-        </li>
-        <li class="feature">
-          <h3><svg class="icon" aria-hidden="true"><use href="icons.svg#hidden" /></svg>Hidden characters</h3>
-          <p class="example ss20">pass&#8203;word</p>
-          <p>Zero-width and text-direction characters show as a red bar.</p>
-        </li>
-        </ul>
-      </section>
-
-      <section class="columns">
-        <div>
-          <h2>Use it</h2>
-          <pre tabindex="0">@font-face {
-  font-family: "Sigil Mono";
-  src: url("SigilMono-Regular.woff2");
-}
-
-code {
-  font-family: "Sigil Mono", monospace;
-}</pre>
-          <p>Brackets, ink, smells and swatches are on by default. Turn on the rest by name.</p>
-        </div>
-        <div>
-          <h2>Get it</h2>
-          <ul class="downloads">
-            <li>
-              <a href="fonts/SigilMono-Regular.woff2" download><svg class="icon" aria-hidden="true"><use href="icons.svg#download" /></svg>Sigil Mono</a>
-              <span>Seven features, about 80 KB</span>
-            </li>
-            <li>
-              <a href="fonts/SigilMonoCalc-Regular.woff2" download><svg class="icon" aria-hidden="true"><use href="icons.svg#download" /></svg>Sigil Mono Calc</a>
-              <span>Adds math and dates, about 150 KB</span>
-            </li>
-            <li>
-              <a href="https://github.com/whynotramaa/mono-font"><svg class="icon" aria-hidden="true"><use href="icons.svg#source" /></svg>Source</a>
-              <span>Python, with tests</span>
-            </li>
-          </ul>
-          <p>Browsers read one line at a time, so bracket depth starts over on each line.</p>
-        </div>
-      </section>
     </main>
-
-    <footer>
-      <p>
-        Based on <a href="https://github.com/googlefonts/spacemono">Space Mono</a> by Colophon Foundry,
-        under the SIL Open Font License. Icons by <a href="https://www.runeicons.com/">Rune Icons</a>.
-      </p>
-    </footer>
   </body>
 </html>
