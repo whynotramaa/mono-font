@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Octate Mono, the film</title>
+    <meta name="description" content="A short film about a font that reads your code." />
+    <meta name="theme-color" content="#f3efe6" />
+    <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+    <link
+      rel="preload"
+      href="../fonts/OctateMonoCalc-Regular.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="film.css" />
+    <script type="module" src="film.js"></script>
+  </head>
+  <body>
+    <main class="screen" aria-label="A short film about Octate Mono">
+      <div class="stage"></div>
+      <textarea
+        class="try"
+        rows="1"
+        spellcheck="false"
+        autocapitalize="off"
+        aria-label="Try the font"
+      >
+12*7=</textarea>
+    </main>
+    <div class="controls">
+      <button type="button" id="play">Play</button>
+      <input type="range" id="place" min="0" max="1000" value="0" aria-label="Place in the film" />
+      <button type="button" id="sound" aria-pressed="true">Sound on</button>
+    </div>
+  </body>
+</html>

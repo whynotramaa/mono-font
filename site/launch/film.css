@@ -1,0 +1,265 @@
+@font-face {
+  font-family: "Octate Mono Calc";
+  src: url("../fonts/OctateMonoCalc-Regular.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Poppins";
+  src: url("../fonts/Poppins-Regular.woff2") format("woff2");
+}
+
+@font-palette-values --math {
+  font-family: "Octate Mono Calc";
+  base-palette: 0;
+  override-colors: 14 #1f2bff;
+}
+
+@font-palette-values --key {
+  font-family: "Octate Mono Calc";
+  base-palette: 0;
+  override-colors: 12 #141310;
+}
+
+@font-palette-values --date {
+  font-family: "Octate Mono Calc";
+  base-palette: 0;
+  override-colors: 14 #ffe14a;
+}
+
+@font-palette-values --pairs-0 {
+  font-family: "Octate Mono Calc";
+  base-palette: 0;
+  override-colors:
+    4 #16130a,
+    5 #16130a,
+    6 #16130a,
+    7 #16130a;
+}
+
+@font-palette-values --pairs-1 {
+  font-family: "Octate Mono Calc";
+  base-palette: 0;
+  override-colors:
+    4 #1f2bff,
+    5 #16130a,
+    6 #16130a,
+    7 #16130a;
+}
+
+@font-palette-values --pairs-2 {
+  font-family: "Octate Mono Calc";
+  base-palette: 0;
+  override-colors:
+    4 #1f2bff,
+    5 #c2123d,
+    6 #16130a,
+    7 #16130a;
+}
+
+@font-palette-values --pairs-3 {
+  font-family: "Octate Mono Calc";
+  base-palette: 0;
+  override-colors:
+    4 #1f2bff,
+    5 #c2123d,
+    6 #00614a,
+    7 #16130a;
+}
+
+@font-palette-values --pairs-4 {
+  font-family: "Octate Mono Calc";
+  base-palette: 0;
+  override-colors:
+    4 #1f2bff,
+    5 #c2123d,
+    6 #00614a,
+    7 #8a2be2;
+}
+
+@font-palette-values --hidden {
+  font-family: "Octate Mono Calc";
+  base-palette: 0;
+  override-colors: 11 #d8001c;
+}
+
+@font-palette-values --note {
+  font-family: "Octate Mono Calc";
+  base-palette: 0;
+  override-colors:
+    2 #ffffff,
+    3 #ffffff;
+}
+
+@font-palette-values --digits {
+  font-family: "Octate Mono Calc";
+  base-palette: 0;
+  override-colors: 13 #d3200f;
+}
+
+@font-palette-values --ink {
+  font-family: "Octate Mono Calc";
+  base-palette: 0;
+  override-colors:
+    0 #ffd84d,
+    1 #9ad3b8;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+}
+
+body {
+  display: grid;
+  height: 100svh;
+  place-items: center;
+  overflow: hidden;
+  background: #161618;
+  color: #ffffff;
+  font-family: "Poppins", system-ui, sans-serif;
+}
+
+.screen {
+  position: relative;
+  width: min(100vw, 177.78svh);
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  container-type: inline-size;
+  cursor: pointer;
+}
+
+.stage {
+  position: absolute;
+  width: 1920px;
+  height: 1080px;
+  overflow: hidden;
+  transform-origin: 0 0;
+}
+
+.scene {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  background: var(--ground);
+  color: var(--ink);
+}
+
+.camera {
+  position: absolute;
+  inset: 0;
+  transform-origin: 0 0;
+}
+
+.stage canvas {
+  position: absolute;
+  inset: 0;
+}
+
+.code,
+.voice,
+.shape {
+  position: absolute;
+  top: 0;
+  left: 0;
+  white-space: pre;
+}
+
+.code {
+  font-family: "Octate Mono Calc", monospace;
+  font-feature-settings: "calt" 0;
+  line-height: 1;
+}
+
+.voice {
+  width: 1920px;
+  letter-spacing: -0.03em;
+  line-height: 1.2;
+  text-align: center;
+}
+
+.voice span {
+  display: inline-block;
+  padding: 0.1em 0.12em;
+}
+
+.try {
+  position: absolute;
+  top: 5%;
+  left: 50%;
+  width: 34cqw;
+  padding: 0.7cqw;
+  border: 1px solid #161618;
+  border-radius: 99rem;
+  background: #ffffff;
+  color: #161618;
+  font-family: "Octate Mono Calc", monospace;
+  font-feature-settings:
+    "calt" 1,
+    "ss18" 1,
+    "ss19" 1,
+    "ss17" 1;
+  font-palette: --math;
+  font-size: max(1rem, 1.7cqw);
+  line-height: 1.3;
+  text-align: center;
+  translate: -50% 0;
+  resize: none;
+  overflow: hidden;
+  visibility: hidden;
+}
+
+.finished .try {
+  visibility: visible;
+}
+
+.controls {
+  position: fixed;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+  padding: 1rem 1.25rem;
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+
+.paused .controls,
+.moving .controls,
+.controls:focus-within {
+  opacity: 1;
+}
+
+.recording .controls,
+.recording .try {
+  display: none;
+}
+
+button {
+  padding: 0.5rem 1.1rem;
+  border: 1px solid #161618;
+  border-radius: 99rem;
+  background: #ffffff;
+  color: #161618;
+  font: inherit;
+  font-size: 0.875rem;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #161618;
+  color: #ffffff;
+}
+
+input[type="range"] {
+  flex: 1;
+  min-width: 0;
+  accent-color: #ffc800;
+}
+
+:focus-visible {
+  outline: 2px solid #1f2bff;
+  outline-offset: 2px;
+}
