@@ -8,13 +8,27 @@
     <meta name="theme-color" content="#1f2bff" />
     <link rel="preload" href="fonts/SigilMonoCalc-Regular.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="stylesheet" href="style.css" />
-    <script src="script.js" defer></script>
+    <script type="module" src="script.js"></script>
   </head>
   <body>
+    <div class="loader" aria-hidden="true">
+      <span class="whisper" data-show="whisper">([{x: 1}])</span>
+      <span class="whisper" data-show="whisper">"#ff4a2e"</span>
+      <span class="whisper" data-show="whisper">// TODO sleep</span>
+      <span class="whisper" data-show="whisper">12*7=</span>
+      <span class="whisper" data-show="whisper">1766680000</span>
+      <span class="whisper" data-show="whisper">1048576</span>
+      <span class="whisper" data-show="whisper">sk-notARealKey12345</span>
+      <span class="whisper" data-show="whisper">{ok: [7]}</span>
+      <b class="cursor"></b>
+      <p class="title" data-show="title">SIGIL</p>
+      <div class="beams"></div>
+      <b class="flood"></b>
+    </div>
     <main>
       <section class="scene stage">
         <h1>Sigil Mono</h1>
-        <textarea class="play" rows="4" wrap="off" spellcheck="false" autocapitalize="off" autocomplete="off" aria-label="Playground">draw([{x: 1}])
+        <textarea class="play" data-show="playground" rows="4" wrap="off" spellcheck="false" autocapitalize="off" autocomplete="off" aria-label="Playground">draw([{x: 1}])
 "#ff5733"
 // TODO sleep
 12*7=</textarea>
@@ -60,22 +74,22 @@
       </section>
 
       <section class="scene ss12" id="more">
-        <textarea class="line wake" rows="1" wrap="off" spellcheck="false" autocapitalize="off" aria-label="Try rainbow brackets">f([{a}])</textarea>
+        <textarea class="line" data-show="brackets" rows="1" wrap="off" spellcheck="false" autocapitalize="off" aria-label="Try rainbow brackets">f([{a}])</textarea>
         <h2>Every bracket finds its other half.</h2>
       </section>
 
       <section class="scene ss13">
-        <textarea class="line wake" rows="1" wrap="off" spellcheck="false" autocapitalize="off" aria-label="Try syntax ink">"hi" // yo</textarea>
+        <textarea class="line" data-show="ink" rows="1" wrap="off" spellcheck="false" autocapitalize="off" aria-label="Try syntax ink">"hi" // yo</textarea>
         <h2>Strings speak up. Comments step back.</h2>
       </section>
 
       <section class="scene ss14">
-        <textarea class="line wake" rows="1" wrap="off" spellcheck="false" autocapitalize="off" aria-label="Try code smells">TODO: nap</textarea>
+        <textarea class="line" data-show="smells" rows="1" wrap="off" spellcheck="false" autocapitalize="off" aria-label="Try code smells">TODO: nap</textarea>
         <h2>The things you forgot to delete.</h2>
       </section>
 
       <section class="scene ss15">
-        <pre class="wall wake" aria-hidden="true">#fbb #feb #efb #bfb #bfe #bef #bbf #ebf #fbe
+        <pre class="wall" data-show="swatches" aria-hidden="true">#fbb #feb #efb #bfb #bfe #bef #bbf #ebf #fbe
 #f99 #fd9 #df9 #9f9 #9fd #9df #99f #d9f #f9d
 #f66 #fc6 #cf6 #6f6 #6fc #6cf #66f #c6f #f6c
 #e44 #eb4 #be4 #4e4 #4eb #4be #44e #b4e #e4b
@@ -87,35 +101,35 @@
       </section>
 
       <section class="scene ss16">
-        <textarea class="line wake" rows="1" wrap="off" spellcheck="false" autocapitalize="off" aria-label="Try digit groups">1048576000</textarea>
+        <textarea class="line" data-show="digits" rows="1" wrap="off" spellcheck="false" autocapitalize="off" aria-label="Try digit groups">1048576000</textarea>
         <h2>Count the zeros without squinting.</h2>
       </section>
 
       <section class="scene ss17">
-        <textarea class="line wake" rows="1" wrap="off" spellcheck="false" autocapitalize="off" aria-label="Try streamer mode">sk-notARealKey12345</textarea>
+        <textarea class="line" data-show="secrets" rows="1" wrap="off" spellcheck="false" autocapitalize="off" aria-label="Try streamer mode">sk-notARealKey12345</textarea>
         <h2>Share your screen, not your keys.</h2>
       </section>
 
       <section class="scene ss18">
-        <textarea class="line wake" rows="1" wrap="off" spellcheck="false" autocapitalize="off" aria-label="Try live math">99*99=</textarea>
+        <textarea class="line" data-show="math" rows="1" wrap="off" spellcheck="false" autocapitalize="off" aria-label="Try live math">99*99=</textarea>
         <h2>The font did that. Change the numbers.</h2>
       </section>
 
       <section class="scene ss19">
-        <textarea class="line wake" rows="1" wrap="off" spellcheck="false" autocapitalize="off" aria-label="Try epoch dates">1766680000</textarea>
+        <textarea class="line" data-show="dates" rows="1" wrap="off" spellcheck="false" autocapitalize="off" aria-label="Try epoch dates">1766680000</textarea>
         <h2>Timestamps, in human.</h2>
       </section>
 
       <section class="scene ss20">
-        <textarea class="line wake" rows="1" wrap="off" spellcheck="false" autocapitalize="off" aria-label="Try hidden characters">ad&#8203;min</textarea>
+        <textarea class="line" data-show="hidden" rows="1" wrap="off" spellcheck="false" autocapitalize="off" aria-label="Try hidden characters">ad&#8203;min</textarea>
         <h2>Something is hiding in this word.</h2>
       </section>
 
       <section class="scene end">
         <nav aria-label="Get the font">
-          <a href="fonts/SigilMono-Regular.woff2" download aria-label="Take it. Download Sigil Mono">Take it.</a>
-          <a href="fonts/SigilMonoCalc-Regular.woff2" download aria-label="With math. Download Sigil Mono Calc">With math.</a>
-          <a href="https://github.com/whynotramaa/mono-font" aria-label="Or read it. Source on GitHub">Or read it.</a>
+          <a data-show="links" href="fonts/SigilMono-Regular.woff2" download aria-label="Take it. Download Sigil Mono">Take it.</a>
+          <a data-show="links" href="fonts/SigilMonoCalc-Regular.woff2" download aria-label="With math. Download Sigil Mono Calc">With math.</a>
+          <a data-show="links" href="https://github.com/whynotramaa/mono-font" aria-label="Or read it. Source on GitHub">Or read it.</a>
         </nav>
         <button type="button" class="pill" id="copy" hidden>Copy CSS</button>
         <p>

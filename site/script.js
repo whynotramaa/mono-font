@@ -1,5 +1,9 @@
+import { playLoader } from "./loader.js";
+import { playScenes } from "./player.js";
+
 const playground = document.querySelector(".play");
 const copyButton = document.querySelector("#copy");
+const wantsStillness = matchMedia("(prefers-reduced-motion: reduce)").matches;
 
 async function copySetting() {
   const features = getComputedStyle(playground).fontFeatureSettings;
@@ -8,7 +12,16 @@ async function copySetting() {
   setTimeout(() => (copyButton.textContent = "Copy CSS"), 1500);
 }
 
+function focusPlayground() {
+  if (matchMedia("(pointer: fine)").matches) playground.focus({ preventScroll: true });
+}
+
+async function open() {
+  if (!wantsStillness) await playLoader();
+  focusPlayground();
+  if (!wantsStillness) playScenes();
+}
+
 copyButton.hidden = false;
 copyButton.addEventListener("click", copySetting);
-
-if (matchMedia("(pointer: fine)").matches) playground.focus({ preventScroll: true });
+open();
