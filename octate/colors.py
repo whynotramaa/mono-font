@@ -3,9 +3,9 @@ from itertools import product
 from fontTools.colorLib.builder import buildCOLR, buildCPAL
 from fontTools.ttLib.tables.C_P_A_L_ import Color
 
-from sigil.features.swatches import HEX
-from sigil.glyphs import DRAWS_ITSELF
-from sigil.settings import load
+from octate.features.swatches import HEX
+from octate.glyphs import DRAWS_ITSELF
+from octate.settings import load
 
 WHITE = "#FFFFFF"
 SWATCH_DARK_INK = "#111111"

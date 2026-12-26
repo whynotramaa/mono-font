@@ -3,10 +3,10 @@ from itertools import combinations
 
 import pytest
 
-from sigil.build import build_font, save
-from sigil.checks import problems
-from sigil.settings import load
-from sigil.shaper import Shaper
+from octate.build import build_font, save
+from octate.checks import problems
+from octate.settings import load
+from octate.shaper import Shaper
 
 TEXT = 'f(a[1]) "x(" // TODO #ff5733 1048576 12*7= ghp_abcdefghijklmnop12 '
 KEEPS_WIDTH = ["ss12", "ss13", "ss14", "ss15", "ss16", "ss17", "ss20"]

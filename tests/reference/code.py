@@ -1,6 +1,6 @@
 import re
 
-from sigil.settings import load
+from octate.settings import load
 
 STRINGS = "\"'`"
 WORD = r"[A-Za-z0-9_]"

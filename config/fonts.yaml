@@ -3,13 +3,13 @@ source: sources/SpaceMono-Regular.ttf
 
 fonts:
   mono:
-    family: Sigil Mono
-    file: SigilMono-Regular
+    family: Octate Mono
+    file: OctateMono-Regular
     features: [ss12, ss13, ss14, ss15, ss16, ss17, ss20]
     max_kilobytes: 250
   calc:
-    family: Sigil Mono Calc
-    file: SigilMonoCalc-Regular
+    family: Octate Mono Calc
+    file: OctateMonoCalc-Regular
     features: [ss12, ss13, ss14, ss15, ss16, ss17, ss18, ss19, ss20]
     max_kilobytes: 600
 

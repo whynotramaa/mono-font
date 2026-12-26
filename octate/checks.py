@@ -2,8 +2,8 @@ import time
 
 import ots
 
-from sigil.colors import contrast
-from sigil.settings import load
+from octate.colors import contrast
+from octate.settings import load
 
 SAMPLE = 'const total = add(12, [3, 4]); // TODO tidy #ff5733 "text" '
 

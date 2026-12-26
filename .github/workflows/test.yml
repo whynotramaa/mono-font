@@ -20,13 +20,13 @@ jobs:
       - run: ruff check .
       - run: ruff format --check .
       - run: pytest
-      - run: python -m sigil
+      - run: python -m octate
       - run: git diff --exit-code dist site/fonts
 
   apple:
     runs-on: macos-latest
     env:
-      SIGIL_SHAPER: coretext
+      OCTATE_SHAPER: coretext
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5

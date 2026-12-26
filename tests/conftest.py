@@ -1,7 +1,7 @@
 import pytest
 
-from sigil.build import build_font, save
-from sigil.shaper import Shaper
+from octate.build import build_font, save
+from octate.shaper import Shaper
 
 
 @pytest.fixture(scope="session", params=["mono", "calc"])

@@ -1,4 +1,4 @@
-# Sigil Mono
+# Octate Mono
 
 A code font that highlights, counts and computes. No JavaScript, no plugin. The font file does all of it.
 
@@ -18,8 +18,8 @@ Copying always gives you the text you typed, never the text the font drew.
 
 | Font | Size | What is in it |
 |---|---|---|
-| Sigil Mono | 80 KB | Every feature except math and dates |
-| Sigil Mono Calc | 147 KB | Every feature |
+| Octate Mono | 80 KB | Every feature except math and dates |
+| Octate Mono Calc | 147 KB | Every feature |
 
 Ready-made files are in `dist/`.
 
@@ -41,12 +41,12 @@ Ready-made files are in `dist/`.
 
 ```css
 @font-face {
-  font-family: "Sigil Mono";
-  src: url("SigilMono-Regular.woff2") format("woff2");
+  font-family: "Octate Mono";
+  src: url("OctateMono-Regular.woff2") format("woff2");
 }
 
 code {
-  font-family: "Sigil Mono", monospace;
+  font-family: "Octate Mono", monospace;
 }
 ```
 
@@ -62,7 +62,7 @@ There are six palettes: Paper, Dusk and Contrast, each in light and dark. Use pa
 
 ```css
 @font-palette-values --dusk-dark {
-  font-family: "Sigil Mono";
+  font-family: "Octate Mono";
   base-palette: 3;
 }
 
@@ -73,7 +73,7 @@ code {
 
 ## How it works
 
-A font can swap one drawing for another based on its neighbors. Sigil chains many of those swaps together.
+A font can swap one drawing for another based on its neighbors. Octate chains many of those swaps together.
 
 ```
 text  ->  find colors  ->  follow strings and brackets  ->  paint  ->  work out answers
@@ -93,7 +93,7 @@ Math works the way it does on paper: one digit at a time, carrying as it goes.
 ```sh
 python -m venv .venv
 .venv/bin/pip install -e ".[dev]"
-.venv/bin/python -m sigil
+.venv/bin/python -m octate
 .venv/bin/pytest
 ```
 
@@ -101,7 +101,7 @@ The build stops with an error if a font gets too big, too slow or too hard to re
 
 ```
 config/     word lists, colors and limits
-sigil/      the build, with one file per feature
+octate/      the build, with one file per feature
 tests/      examples, plus random text checked against plain Python
 site/       the demo page
 dist/       finished fonts

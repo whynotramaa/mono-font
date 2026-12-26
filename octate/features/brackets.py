@@ -1,6 +1,6 @@
-from sigil.features.lexer import DEEPEST, STRAY, state_name
-from sigil.glyphs import BRACKET_COLORS, CLOSERS, OPENERS
-from sigil.rules import rule, text_with
+from octate.features.lexer import DEEPEST, STRAY, state_name
+from octate.glyphs import BRACKET_COLORS, CLOSERS, OPENERS
+from octate.rules import rule, text_with
 
 
 def add(glyphs, rules):

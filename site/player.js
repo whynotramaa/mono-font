@@ -1,7 +1,7 @@
 import { shows } from "./shows.js";
 
 const START_AT = 0.6;
-const YOUR_TURN = "Your turn. Change anything on the Sigil Mono line.";
+const YOUR_TURN = "Your turn. Change anything on the Octate Mono line.";
 
 const isEditable = (element) => element.matches("textarea");
 const withoutHidden = (text) => text.replaceAll("\u200b", "");

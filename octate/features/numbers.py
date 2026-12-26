@@ -1,4 +1,4 @@
-from sigil.glyphs import DIGITS
+from octate.glyphs import DIGITS
 
 
 def look_back(glyphs, group, wanted):

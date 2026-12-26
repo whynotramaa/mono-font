@@ -1,9 +1,9 @@
 from datetime import date, timedelta
 from itertools import product
 
-from sigil.features import numbers
-from sigil.glyphs import DIGITS, WORD
-from sigil.rules import TEXT_ONLY, only, rule, skip
+from octate.features import numbers
+from octate.glyphs import DIGITS, WORD
+from octate.rules import TEXT_ONLY, only, rule, skip
 
 VIEW = only("dates")
 LENGTH = 10

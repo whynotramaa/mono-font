@@ -4,11 +4,11 @@ from importlib import import_module
 
 from fontTools.ttLib import TTFont
 
-from sigil.colors import add_colors
-from sigil.glyphs import GlyphBook
-from sigil.rules import RuleBook
-from sigil.settings import ROOT, groups_for, load
-from sigil.tables import add_features, add_lookups
+from octate.colors import add_colors
+from octate.glyphs import GlyphBook
+from octate.rules import RuleBook
+from octate.settings import ROOT, groups_for, load
+from octate.tables import add_features, add_lookups
 
 ORDER = [
     "swatches",
@@ -39,7 +39,7 @@ def build_font(font_key):
     wanted = groups_for(font_key)
     for group in filter(wanted.__contains__, ORDER):
         rules.group = group
-        import_module(f"sigil.features.{group}").add(glyphs, rules)
+        import_module(f"octate.features.{group}").add(glyphs, rules)
     glyphs.install()
     sweeps = add_lookups(font, glyphs, rules)
     register_features(font, font_key, rules, sweeps)
@@ -70,7 +70,7 @@ def set_names(font, settings):
     version = load("fonts")["version"]
     names = font["name"]
     copyright_line = (
-        f"{names.getDebugName(0)}. Copyright 2026 whynotramaa, for the Sigil additions."
+        f"{names.getDebugName(0)}. Copyright 2026 whynotramaa, for the Octate additions."
     )
     replacements = {
         0: copyright_line,

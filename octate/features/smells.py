@@ -1,6 +1,6 @@
-from sigil.glyphs import WORD
-from sigil.rules import TEXT_ONLY, rule, skip
-from sigil.settings import load
+from octate.glyphs import WORD
+from octate.rules import TEXT_ONLY, rule, skip
+from octate.settings import load
 
 REPEATED = "<=>|"
 

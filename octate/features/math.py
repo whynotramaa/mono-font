@@ -1,8 +1,8 @@
 from itertools import product
 
-from sigil.features import numbers
-from sigil.glyphs import DIGITS, WORD
-from sigil.rules import TEXT_ONLY, only, rule, skip, text_with
+from octate.features import numbers
+from octate.glyphs import DIGITS, WORD
+from octate.rules import TEXT_ONLY, only, rule, skip, text_with
 
 VIEW = only("math")
 LENGTH = 4

@@ -1,7 +1,7 @@
 from itertools import product
 
-from sigil.glyphs import CELL, DIGITS, WORD, rounded_square
-from sigil.rules import TEXT_ONLY, rule, skip
+from octate.glyphs import CELL, DIGITS, WORD, rounded_square
+from octate.rules import TEXT_ONLY, rule, skip
 
 HEX = "0123456789abcdef"
 FORMS = {"short": 1, "long": 2}

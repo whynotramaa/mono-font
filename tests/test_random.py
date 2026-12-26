@@ -5,8 +5,8 @@ import pytest
 
 from tests.reference import code, numbers
 
-CASES = int(os.environ.get("SIGIL_CASES", 20_000))
-SEED = int(os.environ.get("SIGIL_SEED", 1))
+CASES = int(os.environ.get("OCTATE_CASES", 20_000))
+SEED = int(os.environ.get("OCTATE_SEED", 1))
 
 CODE_PIECES = [*"()[]{}\"'`\\/*#-: aI1;", "//", "/*", "*/", "-- ", "# ", "don't", "https://x"]
 SMELL_PIECES = ["TODO", "my", "S", " ", "print(", "print", "console.log", ".", "debugger", "=", "<"]

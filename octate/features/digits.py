@@ -1,5 +1,5 @@
-from sigil.glyphs import DIGITS, GROUPS, WORD
-from sigil.rules import TEXT_ONLY, rule, skip
+from octate.glyphs import DIGITS, GROUPS, WORD
+from octate.rules import TEXT_ONLY, rule, skip
 
 SHORTEST = 5
 

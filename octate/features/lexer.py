@@ -1,5 +1,5 @@
-from sigil.glyphs import LETTERS, WORD
-from sigil.rules import TEXT_ONLY, only, rule, skip
+from octate.glyphs import LETTERS, WORD
+from octate.rules import TEXT_ONLY, only, rule, skip
 
 DEEPEST = 15
 QUOTES = {'"': "double", "'": "single", "`": "template"}

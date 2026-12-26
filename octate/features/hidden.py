@@ -1,5 +1,5 @@
-from sigil.glyphs import HIDDEN_NAME, HIDDEN_WARNING
-from sigil.rules import TEXT_ONLY, rule
+from octate.glyphs import HIDDEN_NAME, HIDDEN_WARNING
+from octate.rules import TEXT_ONLY, rule
 
 
 def add(glyphs, rules):

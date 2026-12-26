@@ -2,9 +2,9 @@ import os
 
 import uharfbuzz as hb
 
-from sigil.glyphs import HIDDEN_NAME, MARK_CLASS
+from octate.glyphs import HIDDEN_NAME, MARK_CLASS
 
-SHAPERS = list(filter(None, [os.environ.get("SIGIL_SHAPER")])) or None
+SHAPERS = list(filter(None, [os.environ.get("OCTATE_SHAPER")])) or None
 
 
 class Shaper:

@@ -1,15 +1,15 @@
 import argparse
 import sys
 
-from sigil.build import build_font, save
-from sigil.checks import milliseconds_per_1000_characters, problems
-from sigil.settings import ROOT, load
-from sigil.shaper import Shaper
+from octate.build import build_font, save
+from octate.checks import milliseconds_per_1000_characters, problems
+from octate.settings import ROOT, load
+from octate.shaper import Shaper
 
 
 def main():
     fonts = load("fonts")["fonts"]
-    parser = argparse.ArgumentParser(prog="sigil", description="Build the Sigil fonts")
+    parser = argparse.ArgumentParser(prog="octate", description="Build the Octate fonts")
     parser.add_argument("--font", choices=fonts, action="append", help="build only this font")
     chosen = parser.parse_args().font or fonts
     found = [problem for font_key in chosen for problem in build_one(font_key, fonts[font_key])]

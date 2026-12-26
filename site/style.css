@@ -5,13 +5,13 @@
 }
 
 @font-face {
-  font-family: "Sigil Mono Calc";
-  src: url("fonts/SigilMonoCalc-Regular.woff2") format("woff2");
+  font-family: "Octate Mono Calc";
+  src: url("fonts/OctateMonoCalc-Regular.woff2") format("woff2");
   font-display: swap;
 }
 
 @font-palette-values --play {
-  font-family: "Sigil Mono Calc";
+  font-family: "Octate Mono Calc";
   base-palette: 0;
   override-colors:
     0 #0a7a3d,
@@ -33,7 +33,7 @@
 }
 
 @font-palette-values --loader {
-  font-family: "Sigil Mono Calc";
+  font-family: "Octate Mono Calc";
   base-palette: 0;
   override-colors:
     0 #ffe14a,
@@ -55,7 +55,7 @@
 }
 
 @font-palette-values --ss12 {
-  font-family: "Sigil Mono Calc";
+  font-family: "Octate Mono Calc";
   base-palette: 0;
   override-colors:
     4 #1f2bff,
@@ -66,7 +66,7 @@
 }
 
 @font-palette-values --ss12-quiet {
-  font-family: "Sigil Mono Calc";
+  font-family: "Octate Mono Calc";
   base-palette: 0;
   override-colors:
     4 #16130a,
@@ -77,7 +77,7 @@
 }
 
 @font-palette-values --ss12-one {
-  font-family: "Sigil Mono Calc";
+  font-family: "Octate Mono Calc";
   base-palette: 0;
   override-colors:
     4 #1f2bff,
@@ -88,7 +88,7 @@
 }
 
 @font-palette-values --ss12-two {
-  font-family: "Sigil Mono Calc";
+  font-family: "Octate Mono Calc";
   base-palette: 0;
   override-colors:
     4 #1f2bff,
@@ -99,7 +99,7 @@
 }
 
 @font-palette-values --ss14 {
-  font-family: "Sigil Mono Calc";
+  font-family: "Octate Mono Calc";
   base-palette: 0;
   override-colors:
     2 #ffffff,
@@ -107,7 +107,7 @@
 }
 
 @font-palette-values --ss14-quiet {
-  font-family: "Sigil Mono Calc";
+  font-family: "Octate Mono Calc";
   base-palette: 0;
   override-colors:
     2 #2a0500,
@@ -115,35 +115,35 @@
 }
 
 @font-palette-values --ss17 {
-  font-family: "Sigil Mono Calc";
+  font-family: "Octate Mono Calc";
   base-palette: 0;
   override-colors:
     12 #141310;
 }
 
 @font-palette-values --ss18 {
-  font-family: "Sigil Mono Calc";
+  font-family: "Octate Mono Calc";
   base-palette: 0;
   override-colors:
     14 #1f2bff;
 }
 
 @font-palette-values --ss19 {
-  font-family: "Sigil Mono Calc";
+  font-family: "Octate Mono Calc";
   base-palette: 0;
   override-colors:
     14 #ffe14a;
 }
 
 @font-palette-values --ss20 {
-  font-family: "Sigil Mono Calc";
+  font-family: "Octate Mono Calc";
   base-palette: 0;
   override-colors:
     11 #d8001c;
 }
 
 @font-palette-values --small {
-  font-family: "Sigil Mono Calc";
+  font-family: "Octate Mono Calc";
   base-palette: 0;
   override-colors:
     0 #ffe14a,
@@ -290,7 +290,7 @@
 
 body {
   background: #ffffff;
-  font: 1rem/1.5 "Sigil Mono Calc", ui-monospace, monospace;
+  font: 1rem/1.5 "Octate Mono Calc", ui-monospace, monospace;
   font-feature-settings: "calt" 0;
 }
 
@@ -408,7 +408,7 @@ a {
 }
 
 .title {
-  transform-origin: 16.5% 50%;
+  transform-origin: 23.8% 50%;
   visibility: hidden;
 }
 
@@ -470,7 +470,7 @@ a {
 
   to {
     opacity: 0;
-    transform: translateX(33.5%) scale(260);
+    transform: translateX(26.2%) scale(260);
   }
 }
 

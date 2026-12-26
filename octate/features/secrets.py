@@ -1,6 +1,6 @@
-from sigil.glyphs import CELL, REDACTED, WORD, rectangle
-from sigil.rules import TEXT_ONLY, rule, skip
-from sigil.settings import load
+from octate.glyphs import CELL, REDACTED, WORD, rectangle
+from octate.rules import TEXT_ONLY, rule, skip
+from octate.settings import load
 
 BAR = "redacted.as.secret"
 

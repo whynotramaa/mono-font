@@ -1,5 +1,5 @@
-from sigil.features.lexer import COMMENT_MODES, QUOTES, STRING_MODES, states
-from sigil.rules import rule, text_with
+from octate.features.lexer import COMMENT_MODES, QUOTES, STRING_MODES, states
+from octate.rules import rule, text_with
 
 
 def add(glyphs, rules):
