@@ -98,6 +98,8 @@
   --ss20: 0;
   --edge: clamp(1rem, 3vw, 3rem);
   --glyph: 0.612;
+  --fill: 0.72;
+  --room: calc((100vw - 2 * var(--edge)) * var(--fill));
   scroll-behavior: smooth;
 }
 
@@ -289,8 +291,8 @@ h1 {
   overflow: auto;
   field-sizing: content;
   font-size: min(
-    calc((100vw - 2 * var(--edge)) / (15 * var(--glyph))),
-    calc((100svh - 13rem) / 4.5)
+    calc(var(--room) / (15 * var(--glyph))),
+    calc((100svh - 13rem) / 5.75)
   );
   font-feature-settings:
     "calt" 0,
@@ -303,7 +305,7 @@ h1 {
     "ss18" var(--ss18),
     "ss19" var(--ss19),
     "ss20" var(--ss20);
-  line-height: 1.1;
+  line-height: 1.25;
 }
 
 .toggles {
@@ -366,23 +368,22 @@ h1 {
 
 .line {
   overflow: auto hidden;
-  font-size: calc((100vw - 2 * var(--edge)) / (var(--characters) * var(--glyph) + 0.1));
+  font-size: calc(var(--room) / (var(--characters) * var(--glyph) + 0.1));
   line-height: 1.4;
 }
 
 .wall {
-  align-self: start;
-  padding-top: 5svh;
+  padding-bottom: 8svh;
   font: inherit;
-  font-size: min(calc((100vw - 2 * var(--edge)) / (44 * var(--glyph))), calc(66svh / 9.6));
-  line-height: 1.2;
+  font-size: min(calc(var(--room) / (44 * var(--glyph))), calc(56svh / 11.2));
+  line-height: 1.4;
 }
 
 h2 {
   grid-area: 1 / 1;
   align-self: end;
-  padding-bottom: 7svh;
-  font-size: clamp(1.5rem, 3.6vw, 4rem);
+  padding-bottom: 10svh;
+  font-size: clamp(1.25rem, 2.6vw, 3rem);
   font-weight: 400;
   letter-spacing: -0.05em;
   line-height: 1.1;
@@ -422,7 +423,7 @@ h2 {
 }
 
 .end nav a {
-  font-size: min(calc((100vw - 2 * var(--edge)) / (11 * var(--glyph))), 21svh);
+  font-size: min(calc(var(--room) / (11 * var(--glyph))), 16svh);
   letter-spacing: -0.06em;
   line-height: 1.1;
   text-decoration: none;
@@ -438,8 +439,13 @@ h2 {
 }
 
 @media (max-width: 40rem) {
+  :root {
+    --fill: 0.86;
+  }
+
   .wall {
-    font-size: calc((100vw - 2 * var(--edge)) / (24.5 * var(--glyph)));
+    font-size: calc(var(--room) / (24.5 * var(--glyph)));
+    max-width: var(--room);
     white-space: normal;
   }
 }
