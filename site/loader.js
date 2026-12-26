@@ -18,10 +18,10 @@ function createBeam(index) {
 
 async function playStory(loader, players) {
   await Promise.race([document.fonts.ready, pause(LONGEST_WAIT)]);
-  await pause(500);
+  await pause(1200);
   loader.dataset.scene = "title";
   players.forEach((player) => player.start());
-  await pause(2500);
+  await pause(2300);
   loader.dataset.scene = "dive";
   await pause(1700);
 }

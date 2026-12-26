@@ -326,22 +326,23 @@ a {
   opacity: 0.8;
 }
 
-.cursor {
-  width: 2px;
-  height: 1.25rem;
-  background: currentColor;
-  animation: blink 0.8s steps(1) infinite;
-}
-
-[data-scene] .cursor {
-  display: none;
-}
-
+.waiting,
 .title {
   padding-left: 0.5em;
   letter-spacing: 0.5em;
   line-height: 1;
-  transform-origin: 31.65% 50%;
+}
+
+.waiting {
+  animation: breathe 1.2s infinite alternate;
+}
+
+[data-scene] .waiting {
+  display: none;
+}
+
+.title {
+  transform-origin: 16.5% 50%;
   visibility: hidden;
 }
 
@@ -390,9 +391,9 @@ a {
   }
 }
 
-@keyframes blink {
-  50% {
-    opacity: 0;
+@keyframes breathe {
+  to {
+    opacity: 0.4;
   }
 }
 
@@ -403,7 +404,7 @@ a {
 
   to {
     opacity: 0;
-    transform: translateX(18.35%) scale(260);
+    transform: translateX(33.5%) scale(260);
   }
 }
 
