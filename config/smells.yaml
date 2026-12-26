@@ -1,0 +1,30 @@
+notes:
+  - TODO
+  - FIXME
+  - HACK
+  - XXX
+  - BUG
+  - "@ts-ignore"
+  - "@ts-expect-error"
+  - "@SuppressWarnings"
+  - eslint-disable
+  - "# noqa"
+  - "# type: ignore"
+  - "//nolint"
+  - "<<<<<<<"
+  - "======="
+  - ">>>>>>>"
+  - "|||||||"
+
+leftovers:
+  - console.log
+  - console.debug
+  - console.trace
+  - debugger
+  - print(
+  - println!
+  - dbg!
+  - pdb.set_trace
+  - breakpoint(
+  - var_dump
+  - binding.pry

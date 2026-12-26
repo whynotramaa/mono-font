@@ -1,0 +1,32 @@
+version: "1.000"
+source: sources/SpaceMono-Regular.ttf
+
+fonts:
+  mono:
+    family: Sigil Mono
+    file: SigilMono-Regular
+    features: [ss12, ss13, ss14, ss15, ss16, ss17, ss20]
+    max_kilobytes: 250
+  calc:
+    family: Sigil Mono Calc
+    file: SigilMonoCalc-Regular
+    features: [ss12, ss13, ss14, ss15, ss16, ss17, ss18, ss19, ss20]
+    max_kilobytes: 600
+
+on_by_default: [ss12, ss13, ss14, ss15]
+
+features:
+  ss12: {name: Rainbow brackets, groups: [lexer, brackets]}
+  ss13: {name: Syntax ink, groups: [lexer, ink]}
+  ss14: {name: Code smells, groups: [smells]}
+  ss15: {name: Hex swatches, groups: [swatches]}
+  ss16: {name: Digit groups, groups: [digits]}
+  ss17: {name: Streamer mode, groups: [secrets]}
+  ss18: {name: Live math, groups: [math]}
+  ss19: {name: Epoch dates, groups: [dates]}
+  ss20: {name: Hidden characters, groups: [hidden]}
+
+limits:
+  glyphs: 40000
+  sweeps: 120
+  milliseconds_per_1000_characters: 30

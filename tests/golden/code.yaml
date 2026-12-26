@@ -1,0 +1,22 @@
+legend: {".": plain, "1": depth1, "2": depth2, "3": depth3, "4": depth4, "5": depth5, "6": depth6, "!": stray, s: string, c: comment, x: smell, d: dim, "*": secret, "0": group0, a: group1, b: group2, e: group3, f: group4, g: group5}
+cases:
+  - {name: nested brackets, tags: [ss12], text: "f(a[b{c}])", look: ".1.2.3.321"}
+  - {name: extra closer, tags: [ss12], text: "(x))", look: "1.1!"}
+  - {name: brackets in a string, tags: [ss12], text: 'f("(", 1)', look: ".1......1"}
+  - {name: escaped quote, tags: [ss12, ss13], text: '"a\"(" (', look: "ssssss.1"}
+  - {name: escaped backslash then a letter, tags: [ss12, ss13], text: '"C:\\d" (', look: "sssssss.1"}
+  - {name: depth seven repeats color one, tags: [ss12], text: "((((((()))))))", look: "12345611654321"}
+  - {name: apostrophe inside a word, tags: [ss12, ss13], text: "don't (", look: "......1"}
+  - {name: decrement is not a comment, tags: [ss12, ss13], text: "i-- > (0)", look: "......1.1"}
+  - {name: web address is not a comment, tags: [ss12, ss13], text: "https://x (", look: "..........1"}
+  - {name: comment runs to the end, tags: [ss12, ss13], text: "( // (x)", look: "1.cccccc"}
+  - {name: block comment ends, tags: [ss12, ss13], text: "/* ( */ (", look: "ccccccc.1"}
+  - {name: note dims the rest, tags: [ss14], text: "TODO: fix", look: "xxxxddddd"}
+  - {name: longer word is not a smell, tags: [ss14], text: "TODOS myTODO", look: "............"}
+  - {name: leftover colors only itself, tags: [ss14], text: "print(a)", look: "xxxxx..."}
+  - {name: conflict marker, tags: [ss14], text: "<<<<<<< HEAD", look: "xxxxxxxddddd"}
+  - {name: long underline is not a conflict, tags: [ss14], text: "========", look: "........"}
+  - {name: smell beats bracket and comment, tags: [ss12, ss13, ss14], text: "// TODO (", look: "cccxxxxdd"}
+  - {name: comment carries accented letters, tags: [ss13], text: "// é ok", look: "ccccccc"}
+  - {name: digit groups, tags: [ss16], text: "1048576", look: "0gfeba0"}
+  - {name: short numbers stay plain, tags: [ss16], text: "2025", look: "...."}

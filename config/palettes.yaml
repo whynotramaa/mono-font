@@ -1,0 +1,28 @@
+contrast:
+  normal: 4.5
+  quiet: 3
+  first_palette_on_dark: 3
+quiet_colors: [dim]
+backgrounds:
+  light: "#FFFFFF"
+  dark: "#0B0B0C"
+
+palettes:
+  - name: Paper Light
+    background: light
+    colors: {string: "#0B7F56", comment: "#6B7280", smell: "#C8281C", dim: "#C96A61", depth1: "#2563EB", depth2: "#9333EA", depth3: "#0B7F56", depth4: "#B45309", depth5: "#DB2777", depth6: "#0E7490", stray: "#6B7280", warning: "#DC2626", secret: "#6B7280", group: "#2563EB", result: "#6B7280", error: "#DC2626"}
+  - name: Paper Dark
+    background: dark
+    colors: {string: "#5EDDAA", comment: "#8B93A1", smell: "#FF6B5E", dim: "#C4675F", depth1: "#6EA8FE", depth2: "#C49BFF", depth3: "#4FD1A1", depth4: "#F5B04A", depth5: "#F78FC0", depth6: "#5BC8E0", stray: "#9CA3AF", warning: "#FF5A5A", secret: "#9CA3AF", group: "#6EA8FE", result: "#9CA3AF", error: "#FF5A5A"}
+  - name: Dusk Light
+    background: light
+    colors: {string: "#5F7136", comment: "#7A6E66", smell: "#B3402E", dim: "#B87468", depth1: "#4A6798", depth2: "#83598F", depth3: "#4F7552", depth4: "#96621F", depth5: "#A8506B", depth6: "#3B7478", stray: "#7A6E66", warning: "#B8382E", secret: "#7A6E66", group: "#4A6798", result: "#7A6E66", error: "#B8382E"}
+  - name: Dusk Dark
+    background: dark
+    colors: {string: "#B7C48A", comment: "#998E85", smell: "#EE8A78", dim: "#B06F64", depth1: "#9DB4DC", depth2: "#CBA9D4", depth3: "#A0C5A2", depth4: "#E0B478", depth5: "#E3A0B4", depth6: "#92C5C8", stray: "#A79C93", warning: "#F0806F", secret: "#A79C93", group: "#9DB4DC", result: "#A79C93", error: "#F0806F"}
+  - name: Contrast Light
+    background: light
+    colors: {string: "#005A3C", comment: "#4A4A4A", smell: "#B00000", dim: "#A04040", depth1: "#0047B3", depth2: "#8A4B00", depth3: "#00604A", depth4: "#A3005C", depth5: "#5B2A9D", depth6: "#1F1F1F", stray: "#4A4A4A", warning: "#D00000", secret: "#4A4A4A", group: "#0047B3", result: "#4A4A4A", error: "#D00000"}
+  - name: Contrast Dark
+    background: dark
+    colors: {string: "#7DF0C0", comment: "#C0C0C0", smell: "#FF8A80", dim: "#D98880", depth1: "#7FC4FF", depth2: "#FFB000", depth3: "#3DE0B0", depth4: "#FF8AC8", depth5: "#C7A6FF", depth6: "#FFFFFF", stray: "#C0C0C0", warning: "#FF7070", secret: "#C0C0C0", group: "#7FC4FF", result: "#C0C0C0", error: "#FF7070"}
