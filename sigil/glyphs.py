@@ -12,6 +12,8 @@ HIDDEN = (
 
 HIDDEN_NAME = "hidden"
 HIDDEN_WARNING = "hidden.as.warning"
+REDACTED = "redacted"
+DRAWS_ITSELF = [HIDDEN_NAME, REDACTED]
 
 BRACKET_COLORS = 6
 CELL = 612

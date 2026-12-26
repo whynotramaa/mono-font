@@ -28,10 +28,16 @@
     <main>
       <section class="scene stage">
         <h1>Sigil Mono</h1>
-        <textarea class="play" data-show="playground" rows="4" wrap="off" spellcheck="false" autocapitalize="off" autocomplete="off" aria-label="Playground">draw([{x: 1}])
-"#ff5733"
-// TODO sleep
-12*7=</textarea>
+        <textarea class="play" data-show="playground" rows="10" wrap="off" spellcheck="false" autocapitalize="off" autocomplete="off" aria-label="Playground">// Edit anything on this page.
+My key is sk-notARealKey12345
+A year has 365*24= hours
+At 1766680000
+Pairs match: a(b[c(d)])
+// TODO stays loud until fixed
+ama&#8203;zon.com is not amazon.com
+299792458 reads in threes
+Paint it #ff5733
+"Text glows" // notes step back</textarea>
         <div class="toggles" role="group" aria-label="Features">
           <label title="Rainbow brackets">
             <input type="checkbox" id="ss12" aria-label="Rainbow brackets" checked />
@@ -50,11 +56,11 @@
             <svg aria-hidden="true"><use href="icons.svg#swatches" /></svg>
           </label>
           <label title="Digit groups">
-            <input type="checkbox" id="ss16" aria-label="Digit groups" />
+            <input type="checkbox" id="ss16" aria-label="Digit groups" checked />
             <svg aria-hidden="true"><use href="icons.svg#digits" /></svg>
           </label>
           <label title="Streamer mode">
-            <input type="checkbox" id="ss17" aria-label="Streamer mode" />
+            <input type="checkbox" id="ss17" aria-label="Streamer mode" checked />
             <svg aria-hidden="true"><use href="icons.svg#secrets" /></svg>
           </label>
           <label title="Live math">
@@ -62,67 +68,121 @@
             <svg aria-hidden="true"><use href="icons.svg#math" /></svg>
           </label>
           <label title="Epoch dates">
-            <input type="checkbox" id="ss19" aria-label="Epoch dates" />
+            <input type="checkbox" id="ss19" aria-label="Epoch dates" checked />
             <svg aria-hidden="true"><use href="icons.svg#dates" /></svg>
           </label>
           <label title="Hidden characters">
-            <input type="checkbox" id="ss20" aria-label="Hidden characters" />
+            <input type="checkbox" id="ss20" aria-label="Hidden characters" checked />
             <svg aria-hidden="true"><use href="icons.svg#hidden" /></svg>
           </label>
         </div>
         <a class="pill" href="#more">Scroll down</a>
       </section>
 
-      <section class="scene ss12" id="more">
-        <textarea class="line" data-show="brackets" rows="1" wrap="off" spellcheck="false" autocapitalize="off" aria-label="Try rainbow brackets">f([{a}])</textarea>
-        <h2>Every bracket finds its other half.</h2>
-      </section>
-
-      <section class="scene ss13">
-        <textarea class="line" data-show="ink" rows="1" wrap="off" spellcheck="false" autocapitalize="off" aria-label="Try syntax ink">"hi" // yo</textarea>
-        <h2>Strings speak up. Comments step back.</h2>
-      </section>
-
-      <section class="scene ss14">
-        <textarea class="line" data-show="smells" rows="1" wrap="off" spellcheck="false" autocapitalize="off" aria-label="Try code smells">TODO: nap</textarea>
-        <h2>The things you forgot to delete.</h2>
-      </section>
-
-      <section class="scene ss15">
-        <pre class="wall" data-show="swatches" aria-hidden="true">#fbb #feb #efb #bfb #bfe #bef #bbf #ebf #fbe
-#f99 #fd9 #df9 #9f9 #9fd #9df #99f #d9f #f9d
-#f66 #fc6 #cf6 #6f6 #6fc #6cf #66f #c6f #f6c
-#e44 #eb4 #be4 #4e4 #4eb #4be #44e #b4e #e4b
-#e11 #ea1 #ae1 #1e1 #1ea #1ae #11e #a1e #e1a
-#c11 #c81 #8c1 #1c1 #1c8 #18c #11c #81c #c18
-#a11 #a71 #7a1 #1a1 #1a7 #17a #11a #71a #a17
-#a00 #a50 #5a0 #0a0 #0a5 #05a #00a #50a #a05</pre>
-        <h2>Hex codes wear their own color.</h2>
-      </section>
-
-      <section class="scene ss16">
-        <textarea class="line" data-show="digits" rows="1" wrap="off" spellcheck="false" autocapitalize="off" aria-label="Try digit groups">1048576000</textarea>
-        <h2>Count the zeros without squinting.</h2>
-      </section>
-
-      <section class="scene ss17">
-        <textarea class="line" data-show="secrets" rows="1" wrap="off" spellcheck="false" autocapitalize="off" aria-label="Try streamer mode">sk-notARealKey12345</textarea>
-        <h2>Share your screen, not your keys.</h2>
+      <section class="scene ss17" id="more">
+        <h2>Keys cover themselves</h2>
+        <p class="story">An API key is a password for code. Show one on a stream or in a screenshot and anyone can use it. Sigil Mono spots the key and blacks it out while you type.</p>
+        <div class="demo">
+          <p class="label">Any other font</p>
+          <p class="mirror">sk-notARealKey12345</p>
+          <p class="label">Sigil Mono</p>
+          <div class="screen">
+            <textarea class="line" data-show="secrets" rows="1" wrap="off" spellcheck="false" autocapitalize="off" aria-label="Keys cover themselves, try it">sk-notARealKey12345</textarea>
+            <div class="marks" aria-hidden="true"></div>
+          </div>
+          <p class="note">Same text in both lines. Only the font is different.</p>
+        </div>
       </section>
 
       <section class="scene ss18">
-        <textarea class="line" data-show="math" rows="1" wrap="off" spellcheck="false" autocapitalize="off" aria-label="Try live math">99*99=</textarea>
-        <h2>The font did that. Change the numbers.</h2>
+        <h2>Type a sum, get the answer</h2>
+        <p class="story">There is no calculator behind this. The rules for adding and multiplying live inside the font, so the answer appears the moment you type the equals sign.</p>
+        <div class="demo">
+          <p class="label">Any other font</p>
+          <p class="mirror">12*7=</p>
+          <p class="label">Sigil Mono</p>
+          <div class="screen">
+            <textarea class="line" data-show="math" rows="1" wrap="off" spellcheck="false" autocapitalize="off" aria-label="Type a sum, get the answer, try it">12*7=</textarea>
+            <div class="marks" aria-hidden="true"></div>
+          </div>
+          <p class="note">The 84 is drawn by the font. Nobody typed it.</p>
+        </div>
       </section>
 
       <section class="scene ss19">
-        <textarea class="line" data-show="dates" rows="1" wrap="off" spellcheck="false" autocapitalize="off" aria-label="Try epoch dates">1766680000</textarea>
-        <h2>Timestamps, in human.</h2>
+        <h2>Timestamps you can read</h2>
+        <p class="story">Computers store time as one long count of seconds. It is perfect for machines and useless for people. Sigil Mono writes the real date next to it.</p>
+        <div class="demo">
+          <p class="label">Any other font</p>
+          <p class="mirror">1766680000</p>
+          <p class="label">Sigil Mono</p>
+          <div class="screen">
+            <textarea class="line" data-show="dates" rows="1" wrap="off" spellcheck="false" autocapitalize="off" aria-label="Timestamps you can read, try it">1766680000</textarea>
+            <div class="marks" aria-hidden="true"></div>
+          </div>
+          <p class="note">The date is drawn by the font, right next to the number.</p>
+        </div>
+      </section>
+
+      <section class="scene ss12">
+        <h2>Every bracket finds its partner</h2>
+        <p class="story">Code is full of brackets inside brackets. Lose track of one and nothing runs. Sigil Mono gives each pair its own color, so you never have to count.</p>
+        <div class="demo">
+          <p class="label">Any other font</p>
+          <p class="mirror">a(b[c(d[0])])</p>
+          <p class="label">Sigil Mono</p>
+          <div class="screen">
+            <textarea class="line" data-show="brackets" rows="1" wrap="off" spellcheck="false" autocapitalize="off" aria-label="Every bracket finds its partner, try it">a(b[c(d[0])])</textarea>
+            <div class="marks" aria-hidden="true"></div>
+          </div>
+          <p class="note">Brackets with the same color belong together.</p>
+        </div>
       </section>
 
       <section class="scene ss20">
-        <textarea class="line" data-show="hidden" rows="1" wrap="off" spellcheck="false" autocapitalize="off" aria-label="Try hidden characters">ad&#8203;min</textarea>
-        <h2>Something is hiding in this word.</h2>
+        <h2>These names are not the same</h2>
+        <p class="story">Some characters have no width, so you cannot see them. Paste one by accident and searches fail, logins break and names stop matching. Sigil Mono marks the spot.</p>
+        <div class="demo">
+          <p class="label">The real name</p>
+          <p class="mirror">amazon.com</p>
+          <p class="label">The copy you pasted, in Sigil Mono</p>
+          <div class="screen">
+            <textarea class="line" data-show="hidden" rows="1" wrap="off" spellcheck="false" autocapitalize="off" aria-label="These names are not the same, try it">ama&#8203;zon.com</textarea>
+            <div class="marks" aria-hidden="true"></div>
+          </div>
+          <p class="note">The red bar marks a character that takes up no space.</p>
+        </div>
+      </section>
+
+      <section class="scene ss14">
+        <h2>Notes you meant to come back to</h2>
+        <p class="story">Programmers leave reminders inside code. TODO is the most common one, and it means there is work left to do. Most get forgotten, so Sigil Mono makes them stand out.</p>
+        <div class="demo">
+          <p class="label">Any other font</p>
+          <p class="mirror">// TODO: fix login</p>
+          <p class="label">Sigil Mono</p>
+          <div class="screen">
+            <textarea class="line" data-show="smells" rows="1" wrap="off" spellcheck="false" autocapitalize="off" aria-label="Notes you meant to come back to, try it">// TODO: fix login</textarea>
+            <div class="marks" aria-hidden="true"></div>
+          </div>
+          <p class="note">TODO means there is still work to do here.</p>
+        </div>
+      </section>
+
+      <section class="scene small">
+        <h2>And the small things</h2>
+        <div class="demo digits">
+          <textarea class="line" data-show="digits" rows="1" wrap="off" spellcheck="false" autocapitalize="off" aria-label="Try digits">1048576000</textarea>
+          <p class="story">Long numbers split into threes, so you can read them at a glance.</p>
+        </div>
+        <div class="demo swatches">
+          <textarea class="line" data-show="swatches" rows="1" wrap="off" spellcheck="false" autocapitalize="off" aria-label="Try swatches">#ff5733</textarea>
+          <p class="story">Color codes show the color they stand for.</p>
+        </div>
+        <div class="demo ink">
+          <textarea class="line" data-show="ink" rows="1" wrap="off" spellcheck="false" autocapitalize="off" aria-label="Try ink">"hello" // a note</textarea>
+          <p class="story">Words in quotes light up. Side notes step back.</p>
+        </div>
       </section>
 
       <section class="scene end">
@@ -133,8 +193,8 @@
         </nav>
         <button type="button" class="pill" id="copy" hidden>Copy CSS</button>
         <p>
-          Drawn from <a href="https://github.com/googlefonts/spacemono">Space Mono</a>, under the SIL
-          Open Font License. Icons by <a href="https://www.runeicons.com/">Rune Icons</a>.
+          Drawn from <a href="https://github.com/googlefonts/spacemono">Space Mono</a>, with <a href="https://github.com/itfoundry/Poppins">Poppins</a>, both
+          under the SIL Open Font License. Icons by <a href="https://www.runeicons.com/">Rune Icons</a>.
         </p>
       </section>
     </main>

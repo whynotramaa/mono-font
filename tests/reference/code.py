@@ -118,7 +118,7 @@ def secrets(text):
     found = [(character, "plain") for character in text]
     for match in pattern.finditer(text):
         start, end = match.span(1)
-        found[start:end] = [("•", "secret")] * (end - start)
+        found[start:end] = [("redacted", "secret")] * (end - start)
     return found
 
 

@@ -4,7 +4,7 @@ from fontTools.colorLib.builder import buildCOLR, buildCPAL
 from fontTools.ttLib.tables.C_P_A_L_ import Color
 
 from sigil.features.swatches import HEX
-from sigil.glyphs import HIDDEN_NAME
+from sigil.glyphs import DRAWS_ITSELF
 from sigil.settings import load
 
 WHITE = "#FFFFFF"
@@ -36,7 +36,7 @@ def color_layers(glyphs, names):
 
 
 def outline(glyph, base):
-    return glyph if base == HIDDEN_NAME else base
+    return glyph if base in DRAWS_ITSELF else base
 
 
 def swatch_layers(glyph, first):

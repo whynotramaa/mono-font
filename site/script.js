@@ -1,5 +1,5 @@
 import { playLoader } from "./loader.js";
-import { playScenes } from "./player.js";
+import { linkMirrors, playScenes } from "./player.js";
 
 const playground = document.querySelector(".play");
 const copyButton = document.querySelector("#copy");
@@ -24,4 +24,5 @@ async function open() {
 
 copyButton.hidden = false;
 copyButton.addEventListener("click", copySetting);
+linkMirrors();
 open();

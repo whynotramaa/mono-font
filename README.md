@@ -9,7 +9,7 @@ you type                      you see
 color: #ff5733                the # becomes a chip of that color
 f(a[b{c}])                    each bracket depth gets its own color
 // TODO fix this              TODO in red, the rest of the line tinted
-ghp_notARealKey1234567        ghp_••••••••••••••••••
+ghp_notARealKey1234567        ghp_██████████████████
 ```
 
 Copying always gives you the text you typed, never the text the font drew.
